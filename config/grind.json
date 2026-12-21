@@ -27,42 +27,36 @@
     }
   },
   "optimization": {
-    "last_update": "2026-12-20",
+    "last_update": "2026-12-21",
     "total_files_scanned": 30,
     "cache": {
       "total_solved": 30,
       "total_time_mins": 60,
-      "current_streak": 2,
+      "current_streak": 1,
       "longest_streak": 16,
-      "last_activity_date": "2026-12-19",
+      "last_activity_date": "2026-12-20",
       "topics": {
-        "hash tables": 11,
-        "arrays": 24,
-        "strings": 9,
-        "implementation": 10,
-        "counting": 1,
-        "prefix sums": 1,
         "math": 9,
+        "implementation": 10,
+        "arrays": 24,
+        "hash tables": 11,
         "hash sets": 4,
-        "two pointers": 1,
-        "sorting": 1,
+        "matrix": 1,
+        "strings": 9,
         "greedy": 2,
-        "geometry": 1,
-        "voting algorithm": 1,
         "hashing": 1,
-        "matrix": 1
+        "two pointers": 1,
+        "voting algorithm": 1,
+        "sorting": 1,
+        "geometry": 1,
+        "counting": 1,
+        "prefix sums": 1
       }
     }
   },
   "stats": {
     "total_solved": 30,
     "platforms": {
-      "LeetCode": {
-        "count": 19,
-        "easy": 13,
-        "medium": 6,
-        "hard": 0
-      },
       "Codeforces": {
         "count": 6,
         "easy": 6,
@@ -75,6 +69,12 @@
         "medium": 0,
         "hard": 0
       },
+      "LeetCode": {
+        "count": 19,
+        "easy": 13,
+        "medium": 6,
+        "hard": 0
+      },
       "HackerRank": {
         "count": 2,
         "easy": 2,
@@ -82,6 +82,6 @@
         "hard": 0
       }
     },
-    "last_scan_timestamp": "2026-12-20"
+    "last_scan_timestamp": "2026-12-21"
   }
 }
